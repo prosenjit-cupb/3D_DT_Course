@@ -266,11 +266,12 @@ The user can toggle between the baseline and the proposed land-use, street-space
 
 _Your answer here._
 
-| **Interactive 3D neighbourhood model** | A spatial representation of Afrikaanderwijk showing buildings, land-use and public-space characteristics. |
-| **Integrated land-use and building information** | Building footprints, heights, estimated GFA/FSI where data permit, land-use distribution and green/public-space share. |
+| **Expected output** | **What users will be able to see or understand** |
+|---|---|
+| **Interactive 3D neighbourhood model** | A spatial representation of Afrikaanderwijk showing buildings, land-use patterns and public-space characteristics. |
+| **Integrated land-use and building information** | Building footprints, building heights, estimated Gross Floor Area (GFA), Floor Space Index (FSI) where data permit, land-use distribution and green/public-space share. |
 | **Multimodal mobility visualisation** | Walking and cycling networks, public transport stops, routes and scheduled services. |
-| **Accessibility maps** | Areas and destinations reachable within 10- and 15-minute walking and cycling travel times, alongside public transport stop accessibility. |
-| **Traffic-condition overview** | Available road speeds and corridor travel times, with transit delays or headway information only where suitable data are available. |
-| **Scenario comparison dashboard** | Visual comparison of existing conditions with proposed land-use development and street-space reallocation scenarios. |
-
+| **Accessibility maps** | Areas and destinations reachable within 10- and 15-minute walking and cycling travel times, alongside accessibility to public transport stops and stations. |
+| **Traffic-condition overview** | Available road speeds and corridor travel times, with public transport delays or headway information included only where suitable data are available. |
+| **Scenario comparison dashboard** | Visual comparison of existing neighbourhood conditions with proposed land-use development and street-space reallocation scenarios. |
 
