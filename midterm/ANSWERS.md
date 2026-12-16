@@ -223,13 +223,10 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 ### 3.4 Methods and tools
 
 | Step | Method | Tool | Why this choice? |
-| --- | --- | --- | --- |
-| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-
 |---|---|---|---|
 | Study-area definition | Select the official Afrikaanderwijk neighbourhood boundary and define a separate buffer or network-analysis extent for nearby transport connections. | CBS Wijk- en Buurtkaart; PDOK; QGIS | CBS provides an authoritative neighbourhood boundary. QGIS supports boundary selection, map preparation and creation of a separate analysis extent. |
 | Data acquisition | Retrieve building, topographic, road-network, public transport, population and available traffic datasets. | PDOK, 3D BAG, BGT, OpenStreetMap, GTFS/NDOV, CBS, NDW; Python | These sources provide the core spatial and transport information required for the prototype. Python can automate downloads and data access where services permit. |
-| Data inspection | Review data formats, coordinate reference systems, attributes, spatial coverage, dates and licence conditions. | QGIS; Python (GeoPandas, Rasterio where relevant); dataset metadata | Early inspection identifies missing attributes, incompatible formats and coverage limitations before integration. |
+| Data inspection | Review data formats, coordinate reference systems, attributes, spatial coverage, dates and licence conditions. | QGIS; Python (GeoPandas; Rasterio where relevant); dataset metadata | Early inspection identifies missing attributes, incompatible formats and coverage limitations before integration. |
 | Spatial preprocessing | Clean, filter, clip and reproject datasets to a common coordinate reference system (EPSG:28992). | Python (GeoPandas, Shapely); QGIS; GDAL | These tools support reproducible spatial processing and ensure that datasets can be overlaid and analysed consistently. |
 | Spatial database development | Store and organise building, land-use, public-space, network and transport datasets in a central spatial database. | PostgreSQL with PostGIS | PostGIS supports spatial storage, queries, joins and integration of multiple vector datasets. |
 | 3D building and land-use analysis | Combine 3D BAG building geometry and attributes with BGT surface information to derive building footprints, height, estimated GFA/FSI where data allow, land-use patterns and green/public-space indicators. | Python (GeoPandas, Shapely); PostGIS; QGIS; 3D BAG; BGT | These tools support building and surface analysis. GFA and FSI will be estimated only where floor information or clearly documented assumptions are available. |
@@ -241,6 +238,7 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 | Data publication | Publish selected spatial layers and scenario outputs through interoperable web services. | pygeoapi or GeoServer; OGC API Features | These services can expose selected geospatial layers for use by the web interface and other compatible clients. |
 | Web visualisation | Build an interactive neighbourhood dashboard with 2D/3D building views, land-use and mobility layers, scenario selection and indicator comparisons. | MapLibre GL JS; web technologies; published geospatial services | MapLibre supports interactive web mapping and can display spatial layers and scenario results in a browser. |
 | Testing and review | Check data integration, map layers, indicator calculations, scenario comparisons and whether the interface presents information clearly for planning users. | QGIS; Python; PostGIS; web browser; documented test cases | These checks help identify data and workflow issues and ensure that the prototype communicates the intended planning information. |
+
 
 
 ## 4. Insights
