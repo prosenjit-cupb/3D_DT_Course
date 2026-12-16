@@ -267,7 +267,7 @@ The user can toggle between the baseline and the proposed land-use, street-space
 **What are the expected outcomes?**
 
 _Your answer here._
-|---|---|
+
 | **Interactive 3D neighbourhood model** | A spatial representation of Afrikaanderwijk showing buildings, land-use and public-space characteristics. |
 | **Integrated land-use and building information** | Building footprints, heights, estimated GFA/FSI where data permit, land-use distribution and green/public-space share. |
 | **Multimodal mobility visualisation** | Walking and cycling networks, public transport stops, routes and scheduled services. |
