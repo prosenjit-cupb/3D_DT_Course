@@ -216,9 +216,8 @@ The prototype will provide standardised access to selected processed spatial inf
 
 Show the relationships and processes that need to occur in your Digital Twin. Save an image in `figures/` or write the flowchart in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
 
-<!-- Uncomment and update this line to show your image:
+Uncomment and update this line to show your image:
 ![Flowchart of the Digital Twin](figures/methodlogy_workflow.png)
--->
 
 ### 3.4 Methods and tools
 
@@ -247,9 +246,9 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 
 Create the mockup by hand, in Figma or with a similar tool, and save an image in `figures/`.
 
-<!-- Uncomment and update this line to show your image:
+Uncomment and update this line to show your image:
 ![UI mockup of the Digital Twin](figures/Digital_Twin_interface.png)
--->
+
 
 ### 4.2 User interaction and expected outcomes
 
