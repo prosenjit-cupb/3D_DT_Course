@@ -267,5 +267,12 @@ The user can toggle between the baseline and the proposed land-use, street-space
 **What are the expected outcomes?**
 
 _Your answer here._
-The interface will differentiate between observed, scheduled, estimated and simulated data. It will also show data timestamps and source information. The mock-up is intended to show the way the planning will work, not what a fully functioning municipal traffic-management system will look like.
+|---|---|
+| **Interactive 3D neighbourhood model** | A spatial representation of Afrikaanderwijk showing buildings, land-use and public-space characteristics. |
+| **Integrated land-use and building information** | Building footprints, heights, estimated GFA/FSI where data permit, land-use distribution and green/public-space share. |
+| **Multimodal mobility visualisation** | Walking and cycling networks, public transport stops, routes and scheduled services. |
+| **Accessibility maps** | Areas and destinations reachable within 10- and 15-minute walking and cycling travel times, alongside public transport stop accessibility. |
+| **Traffic-condition overview** | Available road speeds and corridor travel times, with transit delays or headway information only where suitable data are available. |
+| **Scenario comparison dashboard** | Visual comparison of existing conditions with proposed land-use development and street-space reallocation scenarios. |
+
 
