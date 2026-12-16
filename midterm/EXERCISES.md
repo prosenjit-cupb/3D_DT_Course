@@ -31,7 +31,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 **Result**
 
-![Exercise B1 result](figures/track-b/3D_scene.png)
+![Exercise B1 result](figures/track-b/3d_scene.png)
 ![Exercise B1 result](figures/track-b/layout building.png)
 ![Exercise B1 result](figures/track-b/BAG viewer compare building.png)
 
